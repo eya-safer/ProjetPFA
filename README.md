@@ -44,6 +44,7 @@ Qwen2-VL-2B + LoRA
 - **Authentification :** JWT
 
 ## 📸 Screenshots
+<img width="1670" height="1435" alt="dompharma_captures" src="https://github.com/user-attachments/assets/9fab5520-6c56-4cd8-bb6a-5ae5bbc93be7" />
 
  
 
